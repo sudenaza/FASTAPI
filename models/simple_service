@@ -1,0 +1,6 @@
+from fastapi import FastAPI
+
+sudenaz = FastAPI()
+@sudenaz.get("/")
+def hello_world():
+    return "Hello World!"
